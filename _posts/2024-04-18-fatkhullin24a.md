@@ -10,7 +10,7 @@ abstract: This paper revisits the convergence of Stochastic Mirror Descent (SMD)
   with respect to the Bregman Forward-Backward envelope, which is a stronger measure
   than the commonly used squared norm of gradient mapping. We further extend our results
   to guarantee high probability convergence under sub-Gaussian noise and global convergence
-  under the generalized Bregman Proximal Polyak-{Ł}ojasiewicz condition. Additionally,
+  under the generalized Bregman Proximal Polyak-Łojasiewicz condition. Additionally,
   we illustrate the advantages of our improved SMD theory in various nonconvex machine
   learning tasks by harnessing nonsmooth DGFs. Notably, in the context of nonconvex
   differentially private (DP) learning, our theory yields a simple algorithm with
